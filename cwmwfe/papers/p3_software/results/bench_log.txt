@@ -1,0 +1,30 @@
+vs_M_threads1 16 {'bank': 0.6, 'noise_cov': 16.6, 'moments': 0.1, 'propagate': 1.0, 'cue': 1.1, 'variance': 0.1, 'profile': 0.9, 'Q_eval': 0.0}
+vs_M_threads1 56 {'bank': 0.9, 'noise_cov': 16.8, 'moments': 0.1, 'propagate': 1.4, 'cue': 1.8, 'variance': 0.2, 'profile': 1.6, 'Q_eval': 0.2}
+vs_M_threads1 132 {'bank': 1.5, 'noise_cov': 16.6, 'moments': 0.2, 'propagate': 2.3, 'cue': 5.5, 'variance': 0.9, 'profile': 4.0, 'Q_eval': 0.2}
+vs_M_threads1 330 {'bank': 2.0, 'noise_cov': 16.9, 'moments': 0.2, 'propagate': 6.3, 'cue': 49.3, 'variance': 14.2, 'profile': 35.7, 'Q_eval': 1.6}
+vs_M_threads1 765 {'bank': 3.0, 'noise_cov': 23.2, 'moments': 0.4, 'propagate': 32.4, 'cue': 446.6, 'variance': 195.5, 'profile': 320.2, 'Q_eval': 14.7}
+vs_M_threads1 1188 {'bank': 4.5, 'noise_cov': 16.8, 'moments': 0.3, 'propagate': 57.0, 'cue': 1255.0, 'variance': 505.6, 'profile': 940.0, 'Q_eval': 40.3}
+vs_M_threads1 1944 {'bank': 5.3, 'noise_cov': 16.5, 'moments': 0.4, 'propagate': 153.4, 'cue': 4101.1, 'variance': 1923.9, 'profile': 3185.3, 'Q_eval': 136.3}
+vs_M_threads1 2772 {'bank': 6.5, 'noise_cov': 17.0, 'moments': 0.5, 'propagate': 333.0, 'cue': 10528.7, 'variance': 6650.6, 'profile': 8047.3, 'Q_eval': 366.9}
+vs_M_threads8 16 {'bank': 0.5, 'noise_cov': 16.2, 'moments': 0.1, 'propagate': 1.5, 'cue': 1.1, 'variance': 0.1, 'profile': 0.9, 'Q_eval': 0.0}
+vs_M_threads8 56 {'bank': 1.3, 'noise_cov': 18.7, 'moments': 0.1, 'propagate': 1.1, 'cue': 2.1, 'variance': 0.7, 'profile': 1.5, 'Q_eval': 0.1}
+vs_M_threads8 132 {'bank': 1.4, 'noise_cov': 17.0, 'moments': 0.2, 'propagate': 1.8, 'cue': 9.3, 'variance': 1.0, 'profile': 6.1, 'Q_eval': 0.2}
+vs_M_threads8 330 {'bank': 2.0, 'noise_cov': 18.8, 'moments': 0.3, 'propagate': 5.0, 'cue': 46.1, 'variance': 8.0, 'profile': 52.3, 'Q_eval': 1.4}
+vs_M_threads8 765 {'bank': 3.4, 'noise_cov': 18.3, 'moments': 0.4, 'propagate': 27.6, 'cue': 444.3, 'variance': 70.7, 'profile': 327.8, 'Q_eval': 13.8}
+vs_M_threads8 1188 {'bank': 4.3, 'noise_cov': 16.3, 'moments': 1.2, 'propagate': 56.9, 'cue': 957.2, 'variance': 221.1, 'profile': 772.9, 'Q_eval': 31.3}
+vs_M_threads8 1944 {'bank': 5.3, 'noise_cov': 16.5, 'moments': 0.6, 'propagate': 155.4, 'cue': 2624.7, 'variance': 617.6, 'profile': 1799.0, 'Q_eval': 80.3}
+vs_M_threads8 2772 {'bank': 6.6, 'noise_cov': 16.2, 'moments': 1.1, 'propagate': 333.4, 'cue': 5100.5, 'variance': 1967.7, 'profile': 3866.5, 'Q_eval': 176.5}
+vs_grid_threads8 51 301 {'bank': 2.7, 'noise_cov': 14.0, 'moments': 0.1, 'propagate': 23.0, 'cue': 425.2, 'variance': 62.8, 'profile': 370.0, 'Q_eval': 18.6}
+vs_grid_threads8 51 601 {'bank': 3.4, 'noise_cov': 15.5, 'moments': 0.2, 'propagate': 25.8, 'cue': 318.8, 'variance': 57.1, 'profile': 214.6, 'Q_eval': 10.4}
+vs_grid_threads8 51 1201 {'bank': 4.4, 'noise_cov': 18.9, 'moments': 0.4, 'propagate': 32.4, 'cue': 419.8, 'variance': 94.0, 'profile': 309.3, 'Q_eval': 12.3}
+vs_grid_threads8 101 301 {'bank': 2.7, 'noise_cov': 14.4, 'moments': 0.2, 'propagate': 22.5, 'cue': 262.3, 'variance': 59.9, 'profile': 194.6, 'Q_eval': 10.5}
+vs_grid_threads8 101 601 {'bank': 3.0, 'noise_cov': 17.5, 'moments': 0.6, 'propagate': 25.8, 'cue': 434.6, 'variance': 76.1, 'profile': 310.3, 'Q_eval': 18.4}
+vs_grid_threads8 101 1201 {'bank': 4.6, 'noise_cov': 21.8, 'moments': 0.7, 'propagate': 43.2, 'cue': 339.2, 'variance': 50.4, 'profile': 254.9, 'Q_eval': 9.5}
+vs_grid_threads8 201 301 {'bank': 2.7, 'noise_cov': 15.6, 'moments': 0.4, 'propagate': 27.3, 'cue': 589.2, 'variance': 93.5, 'profile': 310.9, 'Q_eval': 16.4}
+vs_grid_threads8 201 601 {'bank': 3.4, 'noise_cov': 18.9, 'moments': 0.8, 'propagate': 23.5, 'cue': 568.9, 'variance': 74.0, 'profile': 274.4, 'Q_eval': 12.6}
+vs_grid_threads8 201 1201 {'bank': 4.3, 'noise_cov': 26.1, 'moments': 4.1, 'propagate': 28.2, 'cue': 460.1, 'variance': 112.9, 'profile': 351.3, 'Q_eval': 16.6}
+kron_vs_dense_threads8 1111 21.2 88.0 3.4e-16
+kron_vs_dense_threads8 2121 21.4 224.4 1.1e-15
+kron_vs_dense_threads8 4221 21.2 869.6 7.3e-16
+kron_vs_dense_threads8 5226 21.8 915.1 9.0e-16
+saved D:\1\work\dev\fibroscan\cwmwfe\papers\p3_software\results\bench.json

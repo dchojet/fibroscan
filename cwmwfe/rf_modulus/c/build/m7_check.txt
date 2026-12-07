@@ -1,0 +1,43 @@
+﻿cc [cortex-m7] core\te_util.c
+cc [cortex-m7] core\te_cfg.c
+cc [cortex-m7] core\te_rf.c
+cc [cortex-m7] core\te_map.c
+cc [cortex-m7] core\te_est.c
+cc [cortex-m7] core\te_xcorr.c
+cc [cortex-m7] stm32\app_main.c
+cc [cortex-m7] core\te_est.c -DTE_CHOL_F32 (option: float32 work matrix; warning check only)
+
+all objects compiled warning-free for cortex-m7 (FPv5-D16 hardware single+double precision, hard-float ABI)
+  vfma.f64     595 instructions
+  vmul.f64     312 instructions
+  vdiv.f64     193 instructions
+  vsqrt.f64     19 instructions
+  vfma.f32      50 instructions
+  vmul.f32      20 instructions
+
+object                text        rodata          data           bss  .axisram_bss  .sram_d2_bss   .dma_buffer  e_flags
+te_util.o             2828           378             0             0             0             0             0  0x5000400 (hard-float)
+te_cfg.o              5732           320             0             0             0             0             0  0x5000400 (hard-float)
+te_rf.o               3928            88             0             0             0             0             0  0x5000400 (hard-float)
+te_map.o              3208            24             0             0             0             0             0  0x5000400 (hard-float)
+te_est.o             28800           272             0             0             0             0             0  0x5000400 (hard-float)
+te_xcorr.o            4288            24             0             0             0             0             0  0x5000400 (hard-float)
+app_main.o            3264          1058             0         62326        337920        143360          8192  0x5000400 (hard-float)
+TOTAL                52048          2164             0         62326        337920        143360          8192
+
+flash (text+rodata+data) = 54212 B (52.9 KiB);  static RAM (data+bss+custom) = 551798 B (538.9 KiB)
+
+static RAM symbols >= 1024 B:
+  g_est_arena                 337920 B  (  330.0 KiB)  in .axisram_bss
+  g_map_arena                 143360 B  (  140.0 KiB)  in .sram_d2_bss
+  g_line_arena                 61440 B  (   60.0 KiB)  in .bss.g_line_arena
+  g_rx                          8192 B  (    8.0 KiB)  in .dma_buffer
+
+link test (ld.lld, stm32/linker_fragment.ld, heap 8 KB + stack 16 KB in DTCM):
+section                 address      size  region (STM32H743)
+.text                0x08000000     51648  FLASH (ends 0x0800c9c0 of 0x08200000)
+.bss                 0x20000000     62360  DTCM (ends 0x2000f398 of 0x20020000)
+.axisram_bss         0x24000000    337920  AXI SRAM (RAM_D1) (ends 0x24052800 of 0x24080000)
+.dma_buffer          0x30000000      8192  SRAM1-3 (RAM_D2) (ends 0x30002000 of 0x30048000)
+.sram_d2_bss         0x30002000    143360  SRAM1-3 (RAM_D2) (ends 0x30025000 of 0x30048000)
+._user_heap_stack    0x2000f398     24576  DTCM (ends 0x20015398 of 0x20020000)

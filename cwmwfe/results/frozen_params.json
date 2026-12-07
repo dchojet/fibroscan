@@ -1,0 +1,1 @@
+{"lambda": {"wave1": 0.1, "wave2": 0.1}, "q": 6, "hz_mm": [4,7,12], "ht_ms": [3,6,10], "step_frac": 1.0, "time_shift": 0, "noise_cov": "separable Matern fitted to robust variograms", "cue_grid": "20 log-spaced speeds 0.5-6 m/s + Brent", "design_seeds": "20,000,000+ (design_study.py), 500-1000 (diagnostics); test seeds 1,000,000+", "frozen": "2026-12-02"}

@@ -1,0 +1,102 @@
+{
+ "grid": {
+  "z_mm": [
+   20.0,
+   70.0,
+   0.5
+  ],
+  "t_ms": [
+   -10.0,
+   89.99999999999964,
+   0.16666666666666666
+  ],
+  "Nz": 101,
+  "Nt": 601
+ },
+ "roi": {
+  "z_mm": [
+   25.0,
+   65.0
+  ],
+  "t_ms": [
+   0.0,
+   90.0
+  ]
+ },
+ "source": {
+  "type": "single-period sine",
+  "f_hz": 50
+ },
+ "noise_models": {
+  "N1_white": {
+   "sigma_z": 0.0,
+   "sigma_t": 0.0,
+   "depth_ratio": 1.0
+  },
+  "N2_white_hetero": {
+   "sigma_z": 0.0,
+   "sigma_t": 0.0,
+   "depth_ratio": 3.0
+  },
+  "N3_corr_hetero": {
+   "sigma_z": 2.0,
+   "sigma_t": 4.0,
+   "depth_ratio": 3.0
+  },
+  "N4_corr_hetero_outliers": {
+   "sigma_z": 2.0,
+   "sigma_t": 4.0,
+   "depth_ratio": 3.0,
+   "spike_frac": 0.002,
+   "spike_amp": [
+    2.0,
+    5.0
+   ],
+   "bad_frames": 2,
+   "bad_frame_sd": 0.5
+  },
+  "N5_oscillatory": {
+   "sigma_z": 2.0,
+   "sigma_t": 4.0,
+   "depth_ratio": 3.0,
+   "period_t": 10.0
+  }
+ },
+ "kv_eta_mm2_per_ms": 2.0,
+ "layered": {
+  "ratio": 1.2,
+  "z_interface_mm": 45.0
+ },
+ "speeds_m_s": [
+  1.0,
+  1.5,
+  2.0,
+  3.0,
+  4.0,
+  5.0
+ ],
+ "seeds": "E1-E3: 1,000,000 + k (experiment.tasks_main); E5: 3,000,000 + 100*SNR + rep",
+ "frozen_params": {
+  "lambda": {
+   "wave1": 0.1,
+   "wave2": 0.1
+  },
+  "q": 6,
+  "hz_mm": [
+   4,
+   7,
+   12
+  ],
+  "ht_ms": [
+   3,
+   6,
+   10
+  ],
+  "step_frac": 1.0,
+  "time_shift": 0,
+  "noise_cov": "separable Matern fitted to robust variograms",
+  "cue_grid": "20 log-spaced speeds 0.5-6 m/s + Brent",
+  "design_seeds": "20,000,000+ (design_study.py), 500-1000 (diagnostics); test seeds 1,000,000+",
+  "frozen": "2026-12-02"
+ }
+}

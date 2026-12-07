@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cwmwfe"
+version = "0.1.0"
+description = "Covariance-weighted multi-scale weak-form (continuous-updating GMM) estimation of shear-wave speed from transient-elastography depth-time displacement maps"
+readme = "README.md"
+requires-python = ">=3.10"
+# Licence: MIT is proposed (see LICENSE); the final choice is pending with the authors.
+license = "MIT"                  # proposed; final licence pending confirmation by the authors
+license-files = ["LICENSE"]
+authors = [{ name = "CW-MWFE authors (to be completed)" }]
+keywords = ["elastography", "shear-wave speed", "weak form", "generalized method of moments",
+            "continuous-updating estimator", "uncertainty quantification"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+test = ["pytest>=7"]
+paper = ["matplotlib>=3.7", "python-docx>=1.0", "pymupdf>=1.23", "psutil>=5.9"]
+
+# Layout
+# ------
+# The implementation stays in three top-level modules at the repository root (core.py, forward.py,
+# comparators.py) because the published experiment scripts (experiment.py, extra.py, verify.py,
+# analysis.py, sensitivity.py, ...) import them as `import core` and must keep running unchanged.
+# The `cwmwfe` package is a thin public namespace: cwmwfe.core / cwmwfe.forward / cwmwfe.comparators are
+# aliases of those modules (cwmwfe.core is core), and cwmwfe.pipeline adds a high-level API.
+# Recommended: `pip install -e .` from the repository root.
+[tool.setuptools]
+py-modules = ["core", "forward", "comparators"]
+packages = ["cwmwfe"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -p no:cacheprovider"
+markers = ["slow: Monte Carlo tests taking more than a few seconds"]

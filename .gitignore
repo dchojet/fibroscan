@@ -1,0 +1,11 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# P2 dataset map files (442 MB; three exceed GitHub's 100 MB file limit).
+# Regenerate with: python cwmwfe/papers/p2_data/export.py
+cwmwfe/papers/p2_data/dataset/maps_*.npz
+
+# Office lock files
+~$*

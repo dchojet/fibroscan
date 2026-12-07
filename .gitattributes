@@ -1,0 +1,13 @@
+# Never convert line endings in binary data
+*.bin binary
+*.f32 binary
+*.mat binary
+*.npz binary
+*.npy binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.exe binary
+*.pdb binary

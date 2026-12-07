@@ -1,0 +1,20 @@
+# Citation metadata for CW-MWFE. All author, repository, DOI and licence fields are placeholders
+# pending completion by the authors; no personal data is included here.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below and the companion methods paper."
+title: "CW-MWFE: covariance-weighted multi-scale weak-form estimation of shear-wave speed from transient-elastography displacement maps"
+type: software
+version: 0.1.0
+date-released: "2026-12-03"   # placeholder: set to the date of the archived release
+license: MIT                   # proposed; final choice pending with the authors
+authors:
+  - name: "CW-MWFE authors (to be completed)"
+# repository-code: "<repository URL - to be completed>"
+# doi: "<Zenodo DOI - to be completed>"
+keywords:
+  - transient elastography
+  - shear-wave speed
+  - weak form
+  - generalized method of moments
+  - continuous-updating estimator
+  - uncertainty quantification

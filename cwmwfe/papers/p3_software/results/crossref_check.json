@@ -1,0 +1,200 @@
+[
+ {
+  "i": 1,
+  "doi": "10.1016/j.ultrasmedbio.2003.07.001",
+  "ok": true,
+  "crossref_title": "Transient elastography: a new noninvasive method for assessment of hepatic fibrosis",
+  "crossref_year": 2003,
+  "container": "Ultrasound in Medicine &amp; Biology",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 2,
+  "doi": "10.1016/j.jhep.2021.05.025",
+  "ok": true,
+  "crossref_title": "EASL Clinical Practice Guidelines on non-invasive tests for evaluation of liver disease severity and prognosis – 2021 update",
+  "crossref_year": 2021,
+  "container": "Journal of Hepatology",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 3,
+  "doi": "10.1002/hep.25993",
+  "ok": true,
+  "crossref_title": "Determination of reliability criteria for liver stiffness evaluation by transient elastography",
+  "crossref_year": 2013,
+  "container": "Hepatology",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 4,
+  "doi": "10.1016/j.jcp.2021.110525",
+  "ok": true,
+  "crossref_title": "Weak SINDy for partial differential equations",
+  "crossref_year": 2021,
+  "container": "Journal of Computational Physics",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 5,
+  "doi": "10.1137/20M1343166",
+  "ok": true,
+  "crossref_title": "Weak SINDy: Galerkin-Based Data-Driven Model Selection",
+  "crossref_year": 2021,
+  "container": "Multiscale Modeling &amp; Simulation",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 6,
+  "doi": "10.1007/s11538-023-01208-6",
+  "ok": true,
+  "crossref_title": "Direct Estimation of Parameters in ODE Models Using WENDy: Weak-Form Estimation of Nonlinear Dynamics",
+  "crossref_year": 2023,
+  "container": "Bulletin of Mathematical Biology",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 7,
+  "doi": "10.2307/1912775",
+  "ok": true,
+  "crossref_title": "Large Sample Properties of Generalized Method of Moments Estimators",
+  "crossref_year": 1982,
+  "container": "Econometrica",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 8,
+  "doi": "10.1080/07350015.1996.10524656",
+  "ok": true,
+  "crossref_title": "Finite-Sample Properties of Some Alternative GMM Estimators",
+  "crossref_year": 1996,
+  "container": "Journal of Business &amp; Economic Statistics",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 9,
+  "doi": "10.3982/ECTA6224",
+  "ok": true,
+  "crossref_title": "Generalized Method of Moments With Many Weak Moment Conditions",
+  "crossref_year": 2009,
+  "container": "Econometrica",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 10,
+  "doi": "10.1007/978-1-4612-1494-6",
+  "ok": true,
+  "crossref_title": "Interpolation of Spatial Data",
+  "crossref_year": 1999,
+  "container": "Springer Series in Statistics",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 11,
+  "doi": "10.1007/BF01035243",
+  "ok": true,
+  "crossref_title": "Robust estimation of the variogram: I",
+  "crossref_year": 1980,
+  "container": "Journal of the International Association for Mathematical Geology",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 12,
+  "doi": "10.1016/S0047-259X(03)00096-4",
+  "ok": true,
+  "crossref_title": "A well-conditioned estimator for large-dimensional covariance matrices",
+  "crossref_year": 2004,
+  "container": "Journal of Multivariate Analysis",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 13,
+  "doi": "10.1016/S0377-0427(00)00393-9",
+  "ok": true,
+  "crossref_title": "The ubiquitous Kronecker product",
+  "crossref_year": 2000,
+  "container": "Journal of Computational and Applied Mathematics",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 14,
+  "doi": "10.1145/358669.358692",
+  "ok": true,
+  "crossref_title": "Random sample consensus a paradigm for model fitting with applications to image analysis and automated cartography",
+  "crossref_year": 1981,
+  "container": "Communications of the ACM",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 15,
+  "doi": "10.1109/TUFFC.2010.1740",
+  "ok": true,
+  "crossref_title": "Robust estimation of time-of-flight shear wave speed using a radon sum transformation",
+  "crossref_year": 2010,
+  "container": "IEEE Transactions on Ultrasonics, Ferroelectrics and Frequency Control",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 16,
+  "doi": "10.1109/TMI.2008.925077",
+  "ok": true,
+  "crossref_title": "Shear Wave Spectroscopy for <i>In Vivo</i> Quantification of Human Soft Tissues Visco-Elasticity",
+  "crossref_year": 2009,
+  "container": "IEEE Transactions on Medical Imaging",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 17,
+  "doi": "10.1038/s41586-020-2649-2",
+  "ok": true,
+  "crossref_title": "Array programming with NumPy",
+  "crossref_year": 2020,
+  "container": "Nature",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 18,
+  "doi": "10.1038/s41592-019-0686-2",
+  "ok": true,
+  "crossref_title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+  "crossref_year": 2020,
+  "container": "Nature Methods",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 19,
+  "doi": "10.1109/MCSE.2007.55",
+  "ok": true,
+  "crossref_title": "Matplotlib: A 2D Graphics Environment",
+  "crossref_year": 2007,
+  "container": "Computing in Science &amp; Engineering",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 20,
+  "doi": "10.1038/s41597-022-01710-x",
+  "ok": true,
+  "crossref_title": "Introducing the FAIR Principles for research software",
+  "crossref_year": 2022,
+  "container": "Scientific Data",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 21,
+  "doi": "10.1016/j.cam.2005.09.027",
+  "ok": true,
+  "crossref_title": "Statistical inverse problems: Discretization, model reduction and inverse crimes",
+  "crossref_year": 2007,
+  "container": "Journal of Computational and Applied Mathematics",
+  "title_overlap": 1.0
+ },
+ {
+  "i": 22,
+  "doi": "10.1016/j.ultrasmedbio.2010.02.007",
+  "ok": true,
+  "crossref_title": "Improving the Robustness of Time-of-Flight Based Shear Wave Speed Reconstruction Methods Using RANSAC in Human Liver in vivo",
+  "crossref_year": 2010,
+  "container": "Ultrasound in Medicine &amp; Biology",
+  "title_overlap": 1.0
+ }
+]

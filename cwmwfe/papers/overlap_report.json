@@ -1,0 +1,133 @@
+{
+ "n": 8,
+ "words": {
+  "P1": 9385,
+  "P2": 2925,
+  "P3": 3134,
+  "P4": 4333,
+  "P5": 8340
+ },
+ "pairs": {
+  "P1->P2": 0.47,
+  "P1->P3": 0.38,
+  "P1->P4": 0.37,
+  "P1->P5": 0.19,
+  "P2->P1": 1.2,
+  "P2->P3": 0.79,
+  "P2->P4": 1.33,
+  "P2->P5": 0.72,
+  "P3->P1": 1.15,
+  "P3->P2": 0.73,
+  "P3->P4": 0.73,
+  "P3->P5": 0.67,
+  "P4->P1": 0.81,
+  "P4->P2": 0.9,
+  "P4->P3": 0.53,
+  "P4->P5": 0.48,
+  "P5->P1": 0.22,
+  "P5->P2": 0.25,
+  "P5->P3": 0.25,
+  "P5->P4": 0.25
+ },
+ "total": {
+  "P1": 0.84,
+  "P2": 1.91,
+  "P3": 1.31,
+  "P4": 1.29,
+  "P5": 0.25
+ },
+ "passages": [
+  {
+   "a": "P2",
+   "b": "P3",
+   "words": 23,
+   "para": 3,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed keywords transient elastography shear-wave speed"
+  },
+  {
+   "a": "P2",
+   "b": "P4",
+   "words": 23,
+   "para": 3,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed keywords transient elastography shear-wave speed"
+  },
+  {
+   "a": "P3",
+   "b": "P4",
+   "words": 23,
+   "para": 3,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed keywords transient elastography shear-wave speed"
+  },
+  {
+   "a": "P2",
+   "b": "P5",
+   "words": 21,
+   "para": 3,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed keywords transient elastography"
+  },
+  {
+   "a": "P3",
+   "b": "P5",
+   "words": 21,
+   "para": 3,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed keywords transient elastography"
+  },
+  {
+   "a": "P4",
+   "b": "P5",
+   "words": 21,
+   "para": 3,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed keywords transient elastography"
+  },
+  {
+   "a": "P1",
+   "b": "P2",
+   "words": 18,
+   "para": 2,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed"
+  },
+  {
+   "a": "P1",
+   "b": "P3",
+   "words": 18,
+   "para": 2,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed"
+  },
+  {
+   "a": "P1",
+   "b": "P4",
+   "words": 18,
+   "para": 2,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed"
+  },
+  {
+   "a": "P1",
+   "b": "P5",
+   "words": 18,
+   "para": 2,
+   "text": "author names to be completed affiliations to be completed corresponding author name postal address e-mail to be completed"
+  }
+ ],
+ "external": {
+  "P1": {
+   "pct": 0.0,
+   "runs": []
+  },
+  "P2": {
+   "pct": 0.0,
+   "runs": []
+  },
+  "P3": {
+   "pct": 0.0,
+   "runs": []
+  },
+  "P4": {
+   "pct": 0.0,
+   "runs": []
+  },
+  "P5": {
+   "pct": 0.25,
+   "runs": []
+  }
+ }
+}

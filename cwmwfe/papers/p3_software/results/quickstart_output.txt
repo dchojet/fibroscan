@@ -1,0 +1,9 @@
+map: 101 depths x 601 times, true speed 2.0 m/s, SNR 15.0 dB
+W1-CUE      c = 1.986 m/s   95% CI (sandwich) 1.925-2.046   95% CI (profile) 1.919-2.056   M = 765 moments   ok = True
+            stage times (ms): bank 8, noise_cov 42, moments 1, propagate 101, cue_total 3880
+Peak-TOF    c = 1.920 m/s   95% CI 1.857-1.988   ok = True
+RANSAC-TOF  c = 1.916 m/s   95% CI 1.862-1.973   ok = True
+Radon-TOF   c = 2.142 m/s   95% CI n/a   ok = True
+XCorr-TOF   c = 2.029 m/s   95% CI 2.005-2.055   ok = True
+Phase-50Hz  c = 1.875 m/s   95% CI 1.836-1.916   ok = True
+saved D:\1\work\dev\fibroscan\cwmwfe\examples\quickstart.png
