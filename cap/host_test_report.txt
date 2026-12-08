@@ -1,0 +1,10 @@
+RF 120 A-lines, rectangular: spectra and coherence PASS; attenuation 248.6160 dB/m (synthetic truth 250.0)
+RF 120 A-lines, Hann: spectra and coherence PASS; attenuation 248.0667 dB/m (synthetic truth 250.0)
+RF 160 A-lines, rectangular: spectra and coherence PASS; attenuation 251.5484 dB/m (synthetic truth 250.0)
+RF 160 A-lines, Hann: spectra and coherence PASS; attenuation 251.3680 dB/m (synthetic truth 250.0)
+P1: 1500 accepted, 0 rejected; max numerical discrepancy 3.83518e-05 dB/m
+P2: 720 accepted, 240 rejected; max discrepancy 2.60573e-05 dB/m
+P3: 517 accepted, 123 rejected; max discrepancy 2.80566e-05 dB/m
+P4: 500 groups; max interval discrepancy 3.05176e-05 dB/m
+P5: 1000 accepted, 500 rejected; max dimensionless discrepancy 2.25277e-07
+PASS: host C protocol, both RF sizes/windows, five kernels, CRC failure and sequence/state checks. ARM firmware was cross-built; no hardware execution.

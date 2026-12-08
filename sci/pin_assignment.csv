@@ -1,0 +1,13 @@
+Signal,STM32 pin,LQFP144 number,Connection
+USB_DM,PA11,103,USB-C D- via ESD
+USB_DP,PA12,104,USB-C D+ via ESD
+USB_VBUS_SENSE,PA9,101,OTG_FS_VBUS if VBUS sensing enabled
+SWDIO,PA13,105,ST-LINK header pin 2
+SWCLK,PA14,109,ST-LINK header pin 4
+SWO optional,PB3,133,ST-LINK header pin 6
+NRST,NRST,25,ST-LINK header pin 10; 10k pull-up
+BOOT0,BOOT0,138,10k pulldown; jumper to 3V3
+HSE_IN/OUT,PH0/PH1,23/24,Optional crystal/oscillator
+VCAP1/VCAP2,VCAP,71/106,2.2uF low-ESR each to GND
+USB PHY supply,VDD33USB,95,3V3 with local 100nF
+PDR_ON,PDR_ON,142,Tie to 3V3 for internal PDR
